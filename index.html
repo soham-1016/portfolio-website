@@ -1,115 +1,120 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Soham Babbar | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-
-  <!-- Smooth Scroll -->
-  <style>
-    html {
-      scroll-behavior: smooth;
-    }
-  </style>
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soham Babbar | Cloud Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
 
-<nav>
-  <h2>Soham Babbar</h2>
-  <ul>
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#certifications">Certifications</a></li>
-    <li><a href="#education">Education</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
+  <nav class="navbar">
+    <h2>Soham</h2>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+      <button id="darkModeBtn">🌙</button>
+    </div>
+  </nav>
 
-<header>
-  <h1>Hello, I'm Soham 👋</h1>
-  <p>Aspiring Cloud / IT Support Engineer</p>
-</header>
+  <header class="hero">
+    <h1>Soham Babbar</h1>
+    <p>Cloud / IT Support Engineer (Fresher)</p>
+    <a href="https://github.com/soham-1016" target="_blank" class="btn">GitHub Profile</a>
+  </header>
 
-<section id="about">
-  <h2>About Me</h2>
-  <p>
-    Enthusiastic Cloud and IT Support Engineer with a background in Electrical & Electronics Engineering.
-    Skilled in AWS, Linux, and Networking basics. Passionate about cloud technologies and eager to grow
-    in the IT industry by working on real-world systems.
-  </p>
-</section>
+  <section id="about" class="section fade-section">
+    <h2>About Me</h2>
+    <p>
+      Motivated Cloud and IT Support fresher with a background in Electrical & Electronics Engineering.
+      Skilled in AWS fundamentals, Linux, networking, troubleshooting, Docker and GitHub.
+      Interested in cloud infrastructure, IT support and junior cloud engineer roles.
+    </p>
+  </section>
 
-<section id="skills">
-  <h2>Skills</h2>
-  <ul>
-    <li>☁️ AWS (S3, EC2, IAM)</li>
-    <li>🐧 Linux (Command Line Basics)</li>
-    <li>🌐 Networking (IP, DNS, HTTP/HTTPS)</li>
-    <li>🐳 Docker (Basics)</li>
-    <li>🔗 Git & GitHub</li>
-    <li>🖥️ Windows Troubleshooting</li>
-  </ul>
-</section>
+  <section id="education" class="section fade-section">
+    <h2>Education</h2>
+    <ul>
+      <li><strong>B.Tech – Electrical & Electronics Engineering</strong> | Uttarakhand Technical University | 2025</li>
+      <li><strong>Diploma – Electronics Engineering</strong> | Govt. Polytechnic Narendra Nagar | 2021</li>
+      <li><strong>Intermediate (CBSE)</strong> | 2017</li>
+      <li><strong>High School (CBSE)</strong> | 2015</li>
+    </ul>
+  </section>
 
-<section id="projects">
-  <h2>Projects</h2>
+  <section id="skills" class="section fade-section">
+    <h2>Technical Skills</h2>
+    <ul>
+      <li>Cloud Computing Fundamentals</li>
+      <li>AWS Services: EC2, S3, IAM, Lambda, CloudFront, CloudWatch, SNS</li>
+      <li>Linux Administration and Command-Line Basics</li>
+      <li>Networking Fundamentals: IP, DNS, HTTP/HTTPS</li>
+      <li>Git and GitHub Version Control</li>
+      <li>Docker and Containerization Basics</li>
+      <li>Windows OS Troubleshooting and System Support</li>
+      <li>MS Office: Word, Excel, PowerPoint</li>
+      <li>Basic Hardware and Electronics Understanding</li>
+    </ul>
+  </section>
 
-  <div class="card">
-    <h3>AWS S3 Static Website</h3>
-    <p>Hosted a static website using AWS S3 with public access and static hosting.</p>
-    <p><i>Project link coming soon...</i></p>
-  </div>
+  <section id="projects" class="section fade-section">
+    <h2>Projects</h2>
 
-  <div class="card">
-    <h3>Linux Web Server Setup</h3>
-    <p>Installed Apache on Ubuntu and deployed a website using Linux commands.</p>
-    <p><i>Project link coming soon...</i></p>
-  </div>
+    <div class="project">
+      <h3>Static Website Hosting on AWS S3 + CloudFront</h3>
+      <p>Deployed a static website on AWS S3 and configured CloudFront for improved content delivery.</p>
+      <a href="https://github.com/soham-1016" target="_blank">View Code</a>
+    </div>
 
-  <div class="card">
-    <h3>AWS EC2 Deployment</h3>
-    <p>Launched EC2 instance, configured security groups and deployed website via SSH.</p>
-    <p><i>Project link coming soon...</i></p>
-  </div>
+    <div class="project">
+      <h3>Linux Web Server Deployment on AWS EC2</h3>
+      <p>Provisioned an AWS EC2 Linux instance and hosted a web application using Nginx/Apache.</p>
+      <a href="https://github.com/soham-1016" target="_blank">View Code</a>
+    </div>
 
-  <div class="card">
-    <h3>Docker Container Project</h3>
-    <p>Deployed application using Docker containers and learned containerization basics.</p>
-    <p><i>Project link coming soon...</i></p>
-  </div>
+    <div class="project">
+      <h3>Dockerized Application Deployment on EC2</h3>
+      <p>Containerized and deployed an application on AWS EC2 using Docker.</p>
+      <a href="https://github.com/soham-1016" target="_blank">View Code</a>
+    </div>
 
-</section>
+    <div class="project">
+      <h3>CI/CD Pipeline with GitHub Actions + CloudWatch Monitoring</h3>
+      <p>Built a CI/CD pipeline using GitHub Actions and monitored EC2 resources with AWS CloudWatch.</p>
+      <a href="https://github.com/soham-1016" target="_blank">View Code</a>
+    </div>
 
-<!-- FIXED CERTIFICATIONS -->
-<section id="certifications">
-  <h2>Certifications</h2>
-  <p>AWS Certified Cloud Practitioner (In Progress)</p>
-  <p>Linux Basics Certification</p>
-</section>
+    <div class="project">
+      <h3>Event-Driven AWS Mini Application using AWS Lambda</h3>
+      <p>Developed an event-driven AWS mini application using Lambda, S3, SNS and IAM.</p>
+      <a href="https://github.com/soham-1016" target="_blank">View Code</a>
+    </div>
+  </section>
 
-<section id="education">
-  <h2>Education</h2>
-  <p><strong>B.Tech – Electrical & Electronics Engineering</strong> (2025)</p>
-  <p>Uttarakhand Technical University</p>
+  <section id="certifications" class="section fade-section">
+    <h2>Certifications</h2>
+    <p>AWS Certified Cloud Practitioner — In Progress</p>
+    <p>Linux Basics Certification — Online</p>
+  </section>
 
-  <p><strong>Diploma – Electronics Engineering</strong> (2021)</p>
-  <p>Govt. Polytechnic Narendra Nagar</p>
-</section>
+  <section id="contact" class="section fade-section">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:sohamsb0@gmail.com">sohamsb0@gmail.com</a></p>
+    <p>Phone: <a href="tel:+919675438157">+91-9675438157</a></p>
+    <p>GitHub: <a href="https://github.com/soham-1016" target="_blank">github.com/soham-1016</a></p>
+  </section>
 
-<section id="contact">
-  <h2>Contact</h2>
-  <p>📞 +91-9675438157</p>
-  <p>📧 sohamsb0@gmail.com</p>
-  <p>GitHub: <a href="https://github.com/soham-1016" target="_blank">View My GitHub</a></p>
+  <footer>
+    <p>© 2026 Soham Babbar</p>
+  </footer>
 
-  <button onclick="contact()">Send Email</button>
-</section>
+  <button id="topBtn">⬆</button>
 
-<script src="script.js"></script>
-
+  <script src="script.js"></script>
 </body>
 </html>
+  
